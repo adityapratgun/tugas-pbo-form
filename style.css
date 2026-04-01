@@ -2,6 +2,10 @@ body {
     font-family: Arial, sans-serif;
     margin: 50px;
 }
+h2 {
+    text-align: center;
+    color: #4A90E2;
+}
 .container {
     width: 400px;
     margin: 0 auto;

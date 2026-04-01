@@ -9,8 +9,7 @@
 <body>
 
 <div class="container">
-    <h2 style="text-align: center; color: #4A90E2;">Membuat Form Sederhana</h2>
-    
+    <h2>Membuat Form Sederhana</h2>
     <form method="POST" action="">
         <div class="form-group">
             <input type="text" name="firstName" placeholder="First Name" required>
@@ -28,15 +27,12 @@
     </form>
 
     <?php
-    // LOGIC PHP MENGGUNAKAN CLASS DAN OBJECT (NILAI TAMBAH)
     class Pengguna {
-        // Properties
         public $firstName;
         public $lastName;
         public $phone;
         public $address;
 
-        // Constructor untuk menginisialisasi data
         public function __construct($firstName, $lastName, $phone, $address) {
             $this->firstName = $firstName;
             $this->lastName = $lastName;
@@ -44,7 +40,6 @@
             $this->address = $address;
         }
 
-        // Method untuk menampilkan hasil
         public function tampilkanData() {
             echo "<div class='result'>";
             echo "<p>Hi, my name is <strong>" . htmlspecialchars($this->firstName) . " " . htmlspecialchars($this->lastName) . "</strong></p>";
@@ -54,22 +49,16 @@
         }
     }
 
-    // Mengecek apakah tombol submit sudah ditekan
     if (isset($_POST['submit'])) {
-        // Mengambil data dari form
         $fName = $_POST['firstName'];
         $lName = $_POST['lastName'];
         $telp = $_POST['phone'];
         $alamat = $_POST['address'];
 
-        // Membuat Object baru dari Class Pengguna
         $user1 = new Pengguna($fName, $lName, $telp, $alamat);
-
-        // Memanggil method untuk menampilkan hasil di layar
         $user1->tampilkanData();
     }
     ?>
 </div>
-
 </body>
 </html>
