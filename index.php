@@ -4,14 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tugas Form PBO</title>
-    <style>
-        body { font-family: Arial, sans-serif; margin: 50px; }
-        .container { width: 400px; margin: 0 auto; border: 1px solid #ccc; padding: 20px; border-radius: 8px; }
-        .form-group { margin-bottom: 15px; }
-        .form-group input, .form-group textarea { width: 100%; padding: 8px; box-sizing: border-box; }
-        button { width: 100%; padding: 10px; background-color: #007BFF; color: white; border: none; border-radius: 5px; cursor: pointer; }
-        .result { margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
